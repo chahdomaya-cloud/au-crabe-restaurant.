@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Au Crabe - Restaurant gastronomique avec vue sur la lagune d'Oualidia. Cuisine raffinée et produits de la mer frais.">
+    <meta name="keywords" content="restaurant, Oualidia, fruits de mer, lagune, Maroc, gastronomique">
+    <title>Au Crabe - Restaurant Oualidia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="header" id="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-au">AU</span>
+                <span class="logo-crabe">CRABE</span>
+            </div>
+            
+            <nav class="nav-desktop">
+                <a href="#home">Accueil</a>
+                <a href="#about">Notre Histoire</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Galerie</a>
+                <a href="#testimonials">Avis</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <a href="tel:+212630666563" class="reserve-btn">RÉSERVER</a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- MOBILE MENU -->
+        <nav class="nav-mobile" id="navMobile">
+            <a href="#home">Accueil</a>
+            <a href="#about">Notre Histoire</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Galerie</a>
+            <a href="#testimonials">Avis</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <img src="images/au-calme.jpg" alt="Au Crabe - Vue lagune" class="hero-bg">
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <p class="hero-label">Bienvenue à Oualidia</p>
+            <h1 class="hero-title">Au Crabe</h1>
+            <p class="hero-subtitle">Restaurant gastronomique avec vue sur la lagune</p>
+            
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Notre Carte</a>
+                <a href="#contact" class="btn btn-outline">Nous Trouver</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- INFO BAR -->
+    <section class="info-bar">
+        <div class="info-block">
+            <span class="info-icon">🕐</span>
+            <div class="info-text">
+                <strong>Horaires</strong>
+                <p>09h00 - 23h00</p>
+            </div>
+        </div>
+        <div class="info-block">
+            <span class="info-icon">📅</span>
+            <div class="info-text">
+                <strong>Ouverture</strong>
+                <p>7 jours / 7</p>
+            </div>
+        </div>
+        <div class="info-block">
+            <span class="info-icon">📞</span>
+            <div class="info-text">
+                <strong>Réservation</strong>
+                <p><a href="tel:+212630666563" style="color:inherit;text-decoration:none;">+212 6 30 66 65 63</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-images">
+                    <img src="images/caption.jpg" alt="Au Crabe - Restaurant" class="about-img-main">
+                    <img src="images/caption (1).jpg" alt="Au Crabe - Détail" class="about-img-small">
+                </div>
+                
+                <div class="about-text">
+                    <p class="section-label">Notre Histoire</p>
+                    <h2>Une cuisine d'exception<br>face à l'océan</h2>
+                    <div class="separator"></div>
+                    
+                    <p>Situé au cœur de la magnifique lagune d'Oualidia, Au Crabe vous invite à découvrir une cuisine raffinée qui célèbre les trésors de l'Atlantique. Notre chef sélectionne chaque jour les produits les plus frais directement auprès des pêcheurs locaux pour vous offrir une expérience gastronomique authentique et mémorable.</p>
+                    
+                    <p>Dans un cadre élégant et chaleureux, profitez d'une vue imprenable sur la lagune, que ce soit depuis notre salle panoramique ou notre terrasse ensoleillée. Chaque plat est une invitation au voyage, mêlant traditions marocaines et touches contemporaines.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <p class="stat-title">100%</p>
+                            <p class="stat-text">Produits frais</p>
+                        </div>
+                        <div class="stat">
+                            <p class="stat-title">4.9</p>
+                            <p class="stat-text">Note Google</p>
+                        </div>
+                        <div class="stat">
+                            <p class="stat-title">7j/7</p>
+                            <p class="stat-text">Service continu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <p class="section-label">La Carte</p>
+            <h2>Notre Menu</h2>
+            <div class="separator"></div>
+            <p class="section-subtitle">Des produits de la mer d'une fraîcheur incomparable</p>
+            
+            <!-- TABS -->
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="entrees">Entrées</button>
+                <button class="tab-btn" data-tab="poissons">Poissons</button>
+                <button class="tab-btn" data-tab="crustaces">Crustacés</button>
+                <button class="tab-btn" data-tab="desserts">Desserts</button>
+            </div>
+            
+            <!-- MENU ITEMS -->
+            <div class="menu-items">
+                <!-- ENTREES -->
+                <div class="tab-content active" data-tab="entrees">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade Terre et Mer</h3>
+                            <div class="dots"></div>
+                            <span class="price">90 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade Avocat Crevettes</h3>
+                            <div class="dots"></div>
+                            <span class="price">85 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade Marina</h3>
+                            <div class="dots"></div>
+                            <span class="price">90 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Salade Brésilienne</h3>
+                            <div class="dots"></div>
+                            <span class="price">65 DHS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- POISSONS -->
+                <div class="tab-content" data-tab="poissons">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Friture Mixte</h3>
+                            <div class="dots"></div>
+                            <span class="price">120 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Calmar à la Plancha</h3>
+                            <div class="dots"></div>
+                            <span class="price">95 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Pavé de Saumon</h3>
+                            <div class="dots"></div>
+                            <span class="price">145 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Bar Entier Grillé</h3>
+                            <div class="dots"></div>
+                            <span class="price">135 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Sole Meunière</h3>
+                            <div class="dots"></div>
+                            <span class="price">130 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Saint-Pierre Rôti</h3>
+                            <div class="dots"></div>
+                            <span class="price">150 DHS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CRUSTACES -->
+                <div class="tab-content" data-tab="crustaces">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Moules Frites</h3>
+                            <div class="dots"></div>
+                            <span class="price">65 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Couteaux à la Marinière</h3>
+                            <div class="dots"></div>
+                            <span class="price">75 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Huîtres Gratinées au Saumon</h3>
+                            <div class="dots"></div>
+                            <span class="price">105 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Poulpe Grillé</h3>
+                            <div class="dots"></div>
+                            <span class="price">105 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Gambas Flambées</h3>
+                            <div class="dots"></div>
+                            <span class="price">130 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Homard Grillé</h3>
+                            <div class="dots"></div>
+                            <span class="price">Prix du marché</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DESSERTS -->
+                <div class="tab-content" data-tab="desserts">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Tiramisu Maison</h3>
+                            <div class="dots"></div>
+                            <span class="price">50 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Panna Cotta Fruits Rouges</h3>
+                            <div class="dots"></div>
+                            <span class="price">45 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Fruits Frais de Saison</h3>
+                            <div class="dots"></div>
+                            <span class="price">40 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Fondant au Chocolat</h3>
+                            <div class="dots"></div>
+                            <span class="price">55 DHS</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h3>Crème Brûlée</h3>
+                            <div class="dots"></div>
+                            <span class="price">45 DHS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="menu-note">* Tous les prix sont en dirhams marocains. Carte sujette à modifications selon arrivages.</p>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <p class="section-label">En Images</p>
+            <h2>Galerie</h2>
+            <p class="section-subtitle">Découvrez l'ambiance unique de notre établissement</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/caption (2).jpg" alt="Au Crabe - Galerie">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/caption (3).jpg" alt="Au Crabe - Galerie">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/caption (4).jpg" alt="Au Crabe - Galerie">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/caption (5).jpg" alt="Au Crabe - Galerie">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/caption (6).jpg" alt="Au Crabe - Galerie">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/caption (7).jpg" alt="Au Crabe - Galerie">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <p class="section-label">Témoignages</p>
+            <h2>Ce que nos clients disent</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Très bonne adresse à Oualidia ! Les fruits de mer sont délicieux et très frais. Le service est rapide et le personnel est très accueillant. La vue sur la lagune est magnifique. Je recommande vivement !"</p>
+                    <p class="testimonial-author">— Mehdi B.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Excellent restaurant, les plats sont raffinés et généreux. Le poulpe grillé est incroyable, les huîtres sont d'une fraîcheur incomparable. Un des meilleurs restaurants de fruits de mer que j'ai testés au Maroc."</p>
+                    <p class="testimonial-author">— Sophie L.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Super expérience ! Ambiance chaleureuse, terrasse avec vue panoramique sur la lagune. Les produits sont frais, bien préparés. Prix raisonnables pour la qualité. À ne pas manquer si vous passez par Oualidia !"</p>
+                    <p class="testimonial-author">— Karim R.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="section-label">Contact</p>
+                    <h2>Réservez votre table</h2>
+                    <p>Pour une meilleure expérience, nous vous recommandons de réserver votre table à l'avance.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-block">
+                            <span class="detail-icon">📞</span>
+                            <div>
+                                <strong>Téléphone</strong>
+                                <p><a href="tel:+212630666563">+212 6 30 66 65 63</a></p>
+                            </div>
+                        </div>
+                        <div class="detail-block">
+                            <span class="detail-icon">🕐</span>
+                            <div>
+                                <strong>Horaires</strong>
+                                <p>Tous les jours de 09h00 à 23h00</p>
+                            </div>
+                        </div>
+                        <div class="detail-block">
+                            <span class="detail-icon">📍</span>
+                            <div>
+                                <strong>Adresse</strong>
+                                <p>Près De La Mosquée Moulay Abdessalam, Av. Hassan II, Oualidia 24252</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="tel:+212630666563" class="btn btn-primary">📞 Appeler pour réserver</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MAP -->
+        <div class="map-container">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3347.5!2d-9.0305!3d32.7335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sAu%20Crabe%20Restaurant%2C%20Oualidia!5e0!3m2!1sfr!2sma!4v1715000000000" 
+        width="100%" 
+        height="400" 
+        style="border:none;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>AU CRABE</h4>
+                    <p>Restaurant gastronomique situé au cœur de la lagune d'Oualidia, offrant une cuisine raffinée et des produits de la mer exceptionnels.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="TripAdvisor">✓</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#about">Notre Histoire</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Galerie</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#testimonials">Avis Clients</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="tel:+212630666563">Réservation</a></li>
+                        <li><a href="mailto:contact@aucrabe.ma">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 Au Crabe Restaurant - Oualidia. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
